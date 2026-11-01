@@ -1,0 +1,101 @@
+{
+  "environment": {
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "opencv": "4.14.0",
+    "numpy": "2.5.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD"
+  },
+  "commands": [
+    {
+      "argv": [
+        "video",
+        "--source",
+        "out/video.mp4",
+        "--seconds",
+        "0",
+        "--no-window",
+        "--method",
+        "contour",
+        "--canny",
+        "50,150"
+      ],
+      "result": {
+        "command": "video",
+        "source": "out/video.mp4",
+        "method": "contour",
+        "frames": 301,
+        "seconds": 2.07,
+        "width": 640,
+        "height": 480,
+        "source_fps": 30.0,
+        "fps": 145.1,
+        "found_pct": 0.0,
+        "detect_ms_median": 6.3,
+        "saved_frames": 0,
+        "saved_seconds": null,
+        "pipeline_version": "1.1"
+      }
+    },
+    {
+      "argv": [
+        "video",
+        "--source",
+        "out/video.mp4",
+        "--seconds",
+        "0",
+        "--no-window",
+        "--method",
+        "hough",
+        "--canny",
+        "50,150"
+      ],
+      "result": {
+        "command": "video",
+        "source": "out/video.mp4",
+        "method": "hough",
+        "frames": 301,
+        "seconds": 5.32,
+        "width": 640,
+        "height": 480,
+        "source_fps": 30.0,
+        "fps": 56.6,
+        "found_pct": 67.1,
+        "detect_ms_median": 16.7,
+        "saved_frames": 0,
+        "saved_seconds": null,
+        "pipeline_version": "1.1"
+      }
+    },
+    {
+      "argv": [
+        "video",
+        "--source",
+        "out/video.mp4",
+        "--seconds",
+        "0",
+        "--no-window",
+        "--method",
+        "auto",
+        "--canny",
+        "50,150"
+      ],
+      "result": {
+        "command": "video",
+        "source": "out/video.mp4",
+        "method": "auto",
+        "frames": 301,
+        "seconds": 5.29,
+        "width": 640,
+        "height": 480,
+        "source_fps": 30.0,
+        "fps": 56.9,
+        "found_pct": 67.1,
+        "detect_ms_median": 16.8,
+        "saved_frames": 0,
+        "saved_seconds": null,
+        "pipeline_version": "1.1"
+      }
+    }
+  ]
+}

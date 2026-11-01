@@ -1,0 +1,105 @@
+{
+  "environment": {
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "opencv": "4.14.0",
+    "numpy": "2.5.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD"
+  },
+  "commands": [
+    {
+      "argv": [
+        "video",
+        "--source",
+        "0",
+        "--method",
+        "contour",
+        "--canny",
+        "auto",
+        "--seconds",
+        "10"
+      ],
+      "result": {
+        "command": "video",
+        "source": "0",
+        "method": "contour",
+        "frames": 301,
+        "seconds": 14.9,
+        "width": 640,
+        "height": 480,
+        "source_fps": 30.0,
+        "fps": 20.2,
+        "found_pct": 0.0,
+        "detect_ms_median": 11.5,
+        "saved_frames": 0,
+        "saved_seconds": null,
+        "pipeline_version": "1.1"
+      }
+    },
+    {
+      "argv": [
+        "video",
+        "--source",
+        "0",
+        "--method",
+        "hough",
+        "--canny",
+        "auto",
+        "--seconds",
+        "10"
+      ],
+      "result": {
+        "command": "video",
+        "source": "0",
+        "method": "hough",
+        "frames": 277,
+        "seconds": 14.39,
+        "width": 640,
+        "height": 480,
+        "source_fps": 30.0,
+        "fps": 19.2,
+        "found_pct": 32.5,
+        "detect_ms_median": 24.4,
+        "saved_frames": 0,
+        "saved_seconds": null,
+        "pipeline_version": "1.1"
+      }
+    },
+    {
+      "argv": [
+        "video",
+        "--source",
+        "0",
+        "--method",
+        "auto",
+        "--canny",
+        "auto",
+        "--seconds",
+        "10",
+        "--save",
+        "out/video.mp4"
+      ],
+      "result": {
+        "command": "video",
+        "source": "0",
+        "method": "auto",
+        "frames": 239,
+        "seconds": 14.38,
+        "width": 640,
+        "height": 480,
+        "source_fps": 30.0,
+        "fps": 16.6,
+        "found_pct": 52.3,
+        "detect_ms_median": 23.7,
+        "saved_frames": 301,
+        "saved_seconds": 10.03,
+        "pipeline_version": "1.1"
+      }
+    }
+  ],
+  "video_review": {
+    "sha256": "82cf55b465378be1c071d46b25b768d73a5202d79014fb0b3082cb029e8adaf8",
+    "sheet_removed": false,
+    "observations": "Просмотрена последовательность каждых 10 кадров и последний кадр (301 кадр всего). Видны перемещение и наклон листа, перекрытие пальцами. Полного удаления листа из кадра в просмотренной последовательности нет; эпизод отрицательного ответа при отсутствии листа не подтверждён."
+  }
+}

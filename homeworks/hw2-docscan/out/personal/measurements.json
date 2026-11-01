@@ -1,0 +1,3114 @@
+{
+  "environment": {
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "opencv": "4.14.0",
+    "numpy": "2.5.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD"
+  },
+  "commands": [
+    {
+      "argv": [
+        "noise",
+        "data/01.jpg"
+      ],
+      "result": {
+        "command": "noise",
+        "work_size": [
+          480,
+          640
+        ],
+        "noise_sigma": 1.24
+      }
+    },
+    {
+      "argv": [
+        "noise",
+        "data/02.jpg"
+      ],
+      "result": {
+        "command": "noise",
+        "work_size": [
+          480,
+          640
+        ],
+        "noise_sigma": 1.24
+      }
+    },
+    {
+      "argv": [
+        "noise",
+        "data/03.jpg"
+      ],
+      "result": {
+        "command": "noise",
+        "work_size": [
+          480,
+          640
+        ],
+        "noise_sigma": 0.99
+      }
+    },
+    {
+      "argv": [
+        "noise",
+        "data/01.jpg",
+        "--add-sigma",
+        "5"
+      ],
+      "result": {
+        "command": "noise",
+        "work_size": [
+          480,
+          640
+        ],
+        "noise_sigma": 1.24,
+        "added_sigma": 5.0,
+        "noise_sigma_noisy": 5.68,
+        "filter_sigma": 1.6,
+        "noise_after_measured": 0.88,
+        "noise_after_predicted": 0.88
+      }
+    },
+    {
+      "argv": [
+        "noise",
+        "data/01.jpg",
+        "--add-sigma",
+        "10"
+      ],
+      "result": {
+        "command": "noise",
+        "work_size": [
+          480,
+          640
+        ],
+        "noise_sigma": 1.24,
+        "added_sigma": 10.0,
+        "noise_sigma_noisy": 10.38,
+        "filter_sigma": 2.93,
+        "noise_after_measured": 0.97,
+        "noise_after_predicted": 0.96
+      }
+    },
+    {
+      "argv": [
+        "noise",
+        "data/01.jpg",
+        "--add-sigma",
+        "25"
+      ],
+      "result": {
+        "command": "noise",
+        "work_size": [
+          480,
+          640
+        ],
+        "noise_sigma": 1.24,
+        "added_sigma": 25.0,
+        "noise_sigma_noisy": 23.47,
+        "filter_sigma": 3.0,
+        "noise_after_measured": 2.38,
+        "noise_after_predicted": 2.35
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/01.jpg",
+        "-o",
+        "out\\personal\\01_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 187.0,
+        "canny": [
+          125,
+          248
+        ],
+        "edge_pct": 1.7,
+        "segments": 34,
+        "out": "out\\personal\\01_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/01.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\01_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 183.0,
+        "canny": [
+          122,
+          243
+        ],
+        "edge_pct": 5.42,
+        "segments": 203,
+        "out": "out\\personal\\01_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/01.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\01_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 187.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 2.99,
+        "segments": 54,
+        "out": "out\\personal\\01_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/02.jpg",
+        "-o",
+        "out\\personal\\02_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 201.0,
+        "canny": [
+          134,
+          255
+        ],
+        "edge_pct": 1.77,
+        "segments": 35,
+        "out": "out\\personal\\02_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/02.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\02_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 193.0,
+        "canny": [
+          129,
+          255
+        ],
+        "edge_pct": 5.06,
+        "segments": 193,
+        "out": "out\\personal\\02_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/02.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\02_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 201.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 3.57,
+        "segments": 75,
+        "out": "out\\personal\\02_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/03.jpg",
+        "-o",
+        "out\\personal\\03_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.99,
+        "filter_sigma": 1.0,
+        "median": 152.0,
+        "canny": [
+          101,
+          202
+        ],
+        "edge_pct": 2.04,
+        "segments": 49,
+        "out": "out\\personal\\03_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/03.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\03_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 0.99,
+        "filter_sigma": 1.0,
+        "median": 144.0,
+        "canny": [
+          96,
+          191
+        ],
+        "edge_pct": 5.13,
+        "segments": 179,
+        "out": "out\\personal\\03_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/03.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\03_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.99,
+        "filter_sigma": 1.0,
+        "median": 152.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 2.63,
+        "segments": 60,
+        "out": "out\\personal\\03_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/04.jpg",
+        "-o",
+        "out\\personal\\04_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.74,
+        "filter_sigma": 1.0,
+        "median": 177.0,
+        "canny": [
+          118,
+          235
+        ],
+        "edge_pct": 0.6,
+        "segments": 6,
+        "out": "out\\personal\\04_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/04.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\04_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 0.74,
+        "filter_sigma": 1.0,
+        "median": 172.0,
+        "canny": [
+          115,
+          228
+        ],
+        "edge_pct": 4.09,
+        "segments": 161,
+        "out": "out\\personal\\04_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/04.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\04_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.74,
+        "filter_sigma": 1.0,
+        "median": 177.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 1.15,
+        "segments": 22,
+        "out": "out\\personal\\04_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/05.jpg",
+        "-o",
+        "out\\personal\\05_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 180.0,
+        "canny": [
+          120,
+          239
+        ],
+        "edge_pct": 0.74,
+        "segments": 11,
+        "out": "out\\personal\\05_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/05.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\05_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 173.0,
+        "canny": [
+          115,
+          230
+        ],
+        "edge_pct": 4.07,
+        "segments": 166,
+        "out": "out\\personal\\05_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/05.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\05_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 180.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 1.66,
+        "segments": 34,
+        "out": "out\\personal\\05_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/06.jpg",
+        "-o",
+        "out\\personal\\06_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.74,
+        "filter_sigma": 1.0,
+        "median": 82.0,
+        "canny": [
+          54,
+          109
+        ],
+        "edge_pct": 1.12,
+        "segments": 25,
+        "out": "out\\personal\\06_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/06.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\06_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 0.74,
+        "filter_sigma": 1.0,
+        "median": 71.0,
+        "canny": [
+          47,
+          94
+        ],
+        "edge_pct": 3.8,
+        "segments": 159,
+        "out": "out\\personal\\06_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/06.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\06_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.74,
+        "filter_sigma": 1.0,
+        "median": 82.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 0.57,
+        "segments": 6,
+        "out": "out\\personal\\06_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/07.jpg",
+        "-o",
+        "out\\personal\\07_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 148.0,
+        "canny": [
+          99,
+          196
+        ],
+        "edge_pct": 2.05,
+        "segments": 47,
+        "out": "out\\personal\\07_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/07.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\07_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 134.0,
+        "canny": [
+          89,
+          178
+        ],
+        "edge_pct": 4.42,
+        "segments": 171,
+        "out": "out\\personal\\07_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/07.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\07_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 148.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 2.51,
+        "segments": 46,
+        "out": "out\\personal\\07_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/08.jpg",
+        "-o",
+        "out\\personal\\08_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.73,
+        "filter_sigma": 1.0,
+        "median": 161.0,
+        "canny": [
+          107,
+          214
+        ],
+        "edge_pct": 1.9,
+        "segments": 46,
+        "out": "out\\personal\\08_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/08.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\08_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 1.73,
+        "filter_sigma": 1.0,
+        "median": 154.0,
+        "canny": [
+          103,
+          204
+        ],
+        "edge_pct": 4.48,
+        "segments": 177,
+        "out": "out\\personal\\08_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/08.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\08_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.73,
+        "filter_sigma": 1.0,
+        "median": 161.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 2.47,
+        "segments": 53,
+        "out": "out\\personal\\08_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/09.jpg",
+        "-o",
+        "out\\personal\\09_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.74,
+        "filter_sigma": 1.0,
+        "median": 86.0,
+        "canny": [
+          57,
+          114
+        ],
+        "edge_pct": 1.63,
+        "segments": 29,
+        "out": "out\\personal\\09_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/09.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\09_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 0.74,
+        "filter_sigma": 1.0,
+        "median": 81.0,
+        "canny": [
+          54,
+          107
+        ],
+        "edge_pct": 5.29,
+        "segments": 189,
+        "out": "out\\personal\\09_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/09.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\09_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.74,
+        "filter_sigma": 1.0,
+        "median": 86.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 1.43,
+        "segments": 23,
+        "out": "out\\personal\\09_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/10.jpg",
+        "-o",
+        "out\\personal\\10_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 153.0,
+        "canny": [
+          102,
+          203
+        ],
+        "edge_pct": 4.46,
+        "segments": 112,
+        "out": "out\\personal\\10_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/10.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\10_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 97.0,
+        "canny": [
+          64,
+          129
+        ],
+        "edge_pct": 7.99,
+        "segments": 273,
+        "out": "out\\personal\\10_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/10.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\10_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 153.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 4.96,
+        "segments": 102,
+        "out": "out\\personal\\10_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/11.jpg",
+        "-o",
+        "out\\personal\\11_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 177.0,
+        "canny": [
+          118,
+          235
+        ],
+        "edge_pct": 0.79,
+        "segments": 10,
+        "out": "out\\personal\\11_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/11.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\11_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 153.0,
+        "canny": [
+          102,
+          203
+        ],
+        "edge_pct": 4.08,
+        "segments": 165,
+        "out": "out\\personal\\11_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/11.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\11_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 177.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 1.75,
+        "segments": 30,
+        "out": "out\\personal\\11_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/12.jpg",
+        "-o",
+        "out\\personal\\12_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.48,
+        "filter_sigma": 1.0,
+        "median": 153.0,
+        "canny": [
+          102,
+          203
+        ],
+        "edge_pct": 2.82,
+        "segments": 53,
+        "out": "out\\personal\\12_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/12.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\12_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 1.48,
+        "filter_sigma": 1.0,
+        "median": 137.0,
+        "canny": [
+          91,
+          182
+        ],
+        "edge_pct": 6.23,
+        "segments": 221,
+        "out": "out\\personal\\12_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/12.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\12_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.48,
+        "filter_sigma": 1.0,
+        "median": 153.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 3.46,
+        "segments": 61,
+        "out": "out\\personal\\12_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/13.jpg",
+        "-o",
+        "out\\personal\\13_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.99,
+        "filter_sigma": 1.0,
+        "median": 189.0,
+        "canny": [
+          126,
+          251
+        ],
+        "edge_pct": 1.68,
+        "segments": 35,
+        "out": "out\\personal\\13_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/13.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\13_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 0.99,
+        "filter_sigma": 1.0,
+        "median": 182.0,
+        "canny": [
+          121,
+          242
+        ],
+        "edge_pct": 5.04,
+        "segments": 188,
+        "out": "out\\personal\\13_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/13.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\13_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.99,
+        "filter_sigma": 1.0,
+        "median": 189.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 3.65,
+        "segments": 64,
+        "out": "out\\personal\\13_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/14.jpg",
+        "-o",
+        "out\\personal\\14_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.99,
+        "filter_sigma": 1.0,
+        "median": 170.0,
+        "canny": [
+          113,
+          226
+        ],
+        "edge_pct": 1.11,
+        "segments": 23,
+        "out": "out\\personal\\14_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/14.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\14_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 0.99,
+        "filter_sigma": 1.0,
+        "median": 165.0,
+        "canny": [
+          110,
+          219
+        ],
+        "edge_pct": 4.59,
+        "segments": 171,
+        "out": "out\\personal\\14_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/14.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\14_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 0.99,
+        "filter_sigma": 1.0,
+        "median": 170.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 1.73,
+        "segments": 36,
+        "out": "out\\personal\\14_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/15.jpg",
+        "-o",
+        "out\\personal\\15_edges_median.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 174.0,
+        "canny": [
+          116,
+          231
+        ],
+        "edge_pct": 1.55,
+        "segments": 25,
+        "out": "out\\personal\\15_edges_median.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/15.jpg",
+        "--close",
+        "0",
+        "-o",
+        "out\\personal\\15_edges_noclose.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 0,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 161.0,
+        "canny": [
+          107,
+          214
+        ],
+        "edge_pct": 4.58,
+        "segments": 176,
+        "out": "out\\personal\\15_edges_noclose.png"
+      }
+    },
+    {
+      "argv": [
+        "edges",
+        "data/15.jpg",
+        "--canny",
+        "50,150",
+        "-o",
+        "out\\personal\\15_edges_fixed.png"
+      ],
+      "result": {
+        "command": "edges",
+        "close": 9,
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 174.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 2.18,
+        "segments": 37,
+        "out": "out\\personal\\15_edges_fixed.png"
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "01.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.994,
+        "contour_ms": 16.2,
+        "hough_found": true,
+        "hough_iou": 0.984,
+        "hough_ms": 23.9,
+        "auto_found": true,
+        "auto_iou": 0.994,
+        "auto_ms": 14.8,
+        "auto_path": "contour",
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "02.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.992,
+        "contour_ms": 14.8,
+        "hough_found": true,
+        "hough_iou": 0.986,
+        "hough_ms": 22.7,
+        "auto_found": true,
+        "auto_iou": 0.992,
+        "auto_ms": 12.7,
+        "auto_path": "contour",
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "03.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 10.0,
+        "hough_found": true,
+        "hough_iou": 0.891,
+        "hough_ms": 23.9,
+        "auto_found": true,
+        "auto_iou": 0.891,
+        "auto_ms": 25.7,
+        "auto_path": "hough",
+        "hough_ok_of_20": 16
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "04.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 10.9,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 15.6,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 15.8,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "05.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.8,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 18.6,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 19.6,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "06.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 12.4,
+        "hough_found": true,
+        "hough_iou": 0.985,
+        "hough_ms": 21.1,
+        "auto_found": true,
+        "auto_iou": 0.985,
+        "auto_ms": 22.2,
+        "auto_path": "hough",
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "07.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.9,
+        "hough_found": true,
+        "hough_iou": 0.986,
+        "hough_ms": 23.1,
+        "auto_found": true,
+        "auto_iou": 0.986,
+        "auto_ms": 24.1,
+        "auto_path": "hough",
+        "hough_ok_of_20": 19
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "08.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.7,
+        "hough_found": true,
+        "hough_iou": 0.984,
+        "hough_ms": 24.2,
+        "auto_found": true,
+        "auto_iou": 0.984,
+        "auto_ms": 25.2,
+        "auto_path": "hough",
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "09.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 12.0,
+        "hough_found": true,
+        "hough_iou": 0.974,
+        "hough_ms": 23.0,
+        "auto_found": true,
+        "auto_iou": 0.974,
+        "auto_ms": 23.1,
+        "auto_path": "hough",
+        "hough_ok_of_20": 19
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "10.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 12.8,
+        "hough_found": true,
+        "hough_iou": 0.582,
+        "hough_ms": 29.2,
+        "auto_found": true,
+        "auto_iou": 0.582,
+        "auto_ms": 28.9,
+        "auto_path": "hough",
+        "hough_ok_of_20": 3
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "11.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 10.8,
+        "hough_found": true,
+        "hough_iou": 0.248,
+        "hough_ms": 18.7,
+        "auto_found": true,
+        "auto_iou": 0.248,
+        "auto_ms": 18.9,
+        "auto_path": "hough",
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "12.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.5,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 22.3,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 24.0,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "13.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.993,
+        "contour_ms": 12.4,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 20.1,
+        "auto_found": true,
+        "auto_iou": 0.993,
+        "auto_ms": 13.6,
+        "auto_path": "contour",
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "14.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 10.5,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 19.0,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 20.8,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "15.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.2,
+        "hough_found": true,
+        "hough_iou": 0.967,
+        "hough_ms": 21.0,
+        "auto_found": true,
+        "auto_iou": 0.967,
+        "auto_ms": 24.0,
+        "auto_path": "hough",
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "16.jpg",
+        "sheet": false,
+        "contour_found": false,
+        "contour_iou": null,
+        "contour_ms": 11.6,
+        "hough_found": false,
+        "hough_iou": null,
+        "hough_ms": 23.3,
+        "auto_found": false,
+        "auto_iou": null,
+        "auto_ms": 23.7,
+        "auto_path": null,
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "17.jpg",
+        "sheet": false,
+        "contour_found": false,
+        "contour_iou": null,
+        "contour_ms": 9.8,
+        "hough_found": false,
+        "hough_iou": null,
+        "hough_ms": 17.6,
+        "auto_found": false,
+        "auto_iou": null,
+        "auto_ms": 17.7,
+        "auto_path": null,
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "file": "18.jpg",
+        "sheet": false,
+        "contour_found": false,
+        "contour_iou": null,
+        "contour_ms": 10.2,
+        "hough_found": false,
+        "hough_iou": null,
+        "hough_ms": 11.1,
+        "auto_found": false,
+        "auto_iou": null,
+        "auto_ms": 11.5,
+        "auto_path": null,
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--csv",
+        "out\\personal\\eval_median.csv",
+        "--overlays",
+        "out\\personal\\eval_median"
+      ],
+      "result": {
+        "command": "eval",
+        "n": 18,
+        "iou_ok": 0.9,
+        "canny": "auto",
+        "summary": {
+          "contour": {
+            "sheets": 15,
+            "found_iou_ok": 3,
+            "mean_iou": 0.199,
+            "no_sheet": 3,
+            "rejected": 3,
+            "mean_ms": 11.8
+          },
+          "hough": {
+            "sheets": 15,
+            "found_iou_ok": 7,
+            "mean_iou": 0.572,
+            "no_sheet": 3,
+            "rejected": 3,
+            "mean_ms": 21.0
+          },
+          "auto": {
+            "sheets": 15,
+            "found_iou_ok": 8,
+            "mean_iou": 0.64,
+            "no_sheet": 3,
+            "rejected": 3,
+            "mean_ms": 20.3
+          }
+        },
+        "csv": "out\\personal\\eval_median.csv"
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "01.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.874,
+        "contour_ms": 12.8,
+        "hough_found": true,
+        "hough_iou": 0.986,
+        "hough_ms": 25.8,
+        "auto_found": true,
+        "auto_iou": 0.874,
+        "auto_ms": 12.6,
+        "auto_path": "contour",
+        "hough_ok_of_20": 16
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "02.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.992,
+        "contour_ms": 13.0,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 25.4,
+        "auto_found": true,
+        "auto_iou": 0.992,
+        "auto_ms": 13.4,
+        "auto_path": "contour",
+        "hough_ok_of_20": 1
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "03.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 10.6,
+        "hough_found": true,
+        "hough_iou": 0.987,
+        "hough_ms": 26.4,
+        "auto_found": true,
+        "auto_iou": 0.987,
+        "auto_ms": 23.2,
+        "auto_path": "hough",
+        "hough_ok_of_20": 12
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "04.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.3,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 19.7,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 20.2,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "05.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.992,
+        "contour_ms": 11.7,
+        "hough_found": true,
+        "hough_iou": 0.563,
+        "hough_ms": 23.4,
+        "auto_found": true,
+        "auto_iou": 0.992,
+        "auto_ms": 12.3,
+        "auto_path": "contour",
+        "hough_ok_of_20": 10
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "06.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.5,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 17.2,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 16.0,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "07.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 10.7,
+        "hough_found": true,
+        "hough_iou": 0.986,
+        "hough_ms": 24.4,
+        "auto_found": true,
+        "auto_iou": 0.986,
+        "auto_ms": 22.5,
+        "auto_path": "hough",
+        "hough_ok_of_20": 19
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "08.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 12.1,
+        "hough_found": true,
+        "hough_iou": 0.985,
+        "hough_ms": 24.6,
+        "auto_found": true,
+        "auto_iou": 0.985,
+        "auto_ms": 24.4,
+        "auto_path": "hough",
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "09.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 9.9,
+        "hough_found": true,
+        "hough_iou": 0.541,
+        "hough_ms": 20.7,
+        "auto_found": true,
+        "auto_iou": 0.541,
+        "auto_ms": 20.5,
+        "auto_path": "hough",
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "10.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.9,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 26.6,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 26.4,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "11.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 9.7,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 20.7,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 21.4,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "12.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.98,
+        "contour_ms": 13.9,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 23.0,
+        "auto_found": true,
+        "auto_iou": 0.98,
+        "auto_ms": 13.9,
+        "auto_path": "contour",
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "13.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.993,
+        "contour_ms": 13.3,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 24.0,
+        "auto_found": true,
+        "auto_iou": 0.993,
+        "auto_ms": 14.3,
+        "auto_path": "contour",
+        "hough_ok_of_20": 1
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "14.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.986,
+        "contour_ms": 13.2,
+        "hough_found": true,
+        "hough_iou": 0.986,
+        "hough_ms": 21.9,
+        "auto_found": true,
+        "auto_iou": 0.986,
+        "auto_ms": 12.5,
+        "auto_path": "contour",
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "15.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.5,
+        "hough_found": true,
+        "hough_iou": 0.588,
+        "hough_ms": 23.6,
+        "auto_found": true,
+        "auto_iou": 0.588,
+        "auto_ms": 23.7,
+        "auto_path": "hough",
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "16.jpg",
+        "sheet": false,
+        "contour_found": false,
+        "contour_iou": null,
+        "contour_ms": 11.6,
+        "hough_found": false,
+        "hough_iou": null,
+        "hough_ms": 23.3,
+        "auto_found": false,
+        "auto_iou": null,
+        "auto_ms": 23.2,
+        "auto_path": null,
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "17.jpg",
+        "sheet": false,
+        "contour_found": false,
+        "contour_iou": null,
+        "contour_ms": 12.5,
+        "hough_found": true,
+        "hough_iou": null,
+        "hough_ms": 21.4,
+        "auto_found": true,
+        "auto_iou": null,
+        "auto_ms": 21.5,
+        "auto_path": "hough",
+        "hough_ok_of_20": 3
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "file": "18.jpg",
+        "sheet": false,
+        "contour_found": false,
+        "contour_iou": null,
+        "contour_ms": 9.1,
+        "hough_found": false,
+        "hough_iou": null,
+        "hough_ms": 11.0,
+        "auto_found": false,
+        "auto_iou": null,
+        "auto_ms": 10.1,
+        "auto_path": null,
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--canny",
+        "50,150",
+        "--csv",
+        "out\\personal\\eval_fixed.csv",
+        "--overlays",
+        "out\\personal\\eval_fixed"
+      ],
+      "result": {
+        "command": "eval",
+        "n": 18,
+        "iou_ok": 0.9,
+        "canny": [
+          50,
+          150
+        ],
+        "summary": {
+          "contour": {
+            "sheets": 15,
+            "found_iou_ok": 5,
+            "mean_iou": 0.388,
+            "no_sheet": 3,
+            "rejected": 3,
+            "mean_ms": 11.7
+          },
+          "hough": {
+            "sheets": 15,
+            "found_iou_ok": 5,
+            "mean_iou": 0.441,
+            "no_sheet": 3,
+            "rejected": 2,
+            "mean_ms": 22.4
+          },
+          "auto": {
+            "sheets": 15,
+            "found_iou_ok": 8,
+            "mean_iou": 0.66,
+            "no_sheet": 3,
+            "rejected": 2,
+            "mean_ms": 18.5
+          }
+        },
+        "csv": "out\\personal\\eval_fixed.csv"
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "01.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.995,
+        "contour_ms": 12.8,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 33.8,
+        "auto_found": true,
+        "auto_iou": 0.995,
+        "auto_ms": 12.2,
+        "auto_path": "contour",
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "02.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.994,
+        "contour_ms": 17.2,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 34.4,
+        "auto_found": true,
+        "auto_iou": 0.994,
+        "auto_ms": 16.5,
+        "auto_path": "contour",
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "03.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.3,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 31.3,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 31.7,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "04.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 13.4,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 31.5,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 32.6,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "05.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.5,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 30.5,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 30.9,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "06.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 12.3,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 33.1,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 29.1,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "07.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.0,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 32.8,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 32.7,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "08.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 14.1,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 34.7,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 41.1,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "09.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 13.0,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 34.3,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 35.4,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "10.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 15.1,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 41.4,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 41.0,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "11.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 11.7,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 30.9,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 30.4,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "12.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 16.0,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 38.9,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 40.2,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "13.jpg",
+        "sheet": true,
+        "contour_found": true,
+        "contour_iou": 0.993,
+        "contour_ms": 15.5,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 32.8,
+        "auto_found": true,
+        "auto_iou": 0.993,
+        "auto_ms": 15.0,
+        "auto_path": "contour",
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "14.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 13.4,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 32.4,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 33.9,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "15.jpg",
+        "sheet": true,
+        "contour_found": false,
+        "contour_iou": 0.0,
+        "contour_ms": 13.4,
+        "hough_found": false,
+        "hough_iou": 0.0,
+        "hough_ms": 30.6,
+        "auto_found": false,
+        "auto_iou": 0.0,
+        "auto_ms": 33.3,
+        "auto_path": null,
+        "hough_ok_of_20": 0
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "16.jpg",
+        "sheet": false,
+        "contour_found": false,
+        "contour_iou": null,
+        "contour_ms": 13.7,
+        "hough_found": false,
+        "hough_iou": null,
+        "hough_ms": 29.4,
+        "auto_found": false,
+        "auto_iou": null,
+        "auto_ms": 29.4,
+        "auto_path": null,
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "17.jpg",
+        "sheet": false,
+        "contour_found": false,
+        "contour_iou": null,
+        "contour_ms": 11.5,
+        "hough_found": false,
+        "hough_iou": null,
+        "hough_ms": 31.9,
+        "auto_found": false,
+        "auto_iou": null,
+        "auto_ms": 34.2,
+        "auto_path": null,
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "file": "18.jpg",
+        "sheet": false,
+        "contour_found": false,
+        "contour_iou": null,
+        "contour_ms": 10.3,
+        "hough_found": false,
+        "hough_iou": null,
+        "hough_ms": 10.6,
+        "auto_found": false,
+        "auto_iou": null,
+        "auto_ms": 10.1,
+        "auto_path": null,
+        "hough_ok_of_20": 20
+      }
+    },
+    {
+      "argv": [
+        "eval",
+        "data",
+        "--ann",
+        "data/corners.json",
+        "--seeds",
+        "20",
+        "--close",
+        "0",
+        "--csv",
+        "out\\personal\\eval_noclose.csv",
+        "--overlays",
+        "out\\personal\\eval_noclose"
+      ],
+      "result": {
+        "command": "eval",
+        "n": 18,
+        "iou_ok": 0.9,
+        "canny": "auto",
+        "summary": {
+          "contour": {
+            "sheets": 15,
+            "found_iou_ok": 3,
+            "mean_iou": 0.199,
+            "no_sheet": 3,
+            "rejected": 3,
+            "mean_ms": 13.2
+          },
+          "hough": {
+            "sheets": 15,
+            "found_iou_ok": 0,
+            "mean_iou": 0.0,
+            "no_sheet": 3,
+            "rejected": 3,
+            "mean_ms": 32.0
+          },
+          "auto": {
+            "sheets": 15,
+            "found_iou_ok": 3,
+            "mean_iou": 0.199,
+            "no_sheet": 3,
+            "rejected": 3,
+            "mean_ms": 29.4
+          }
+        },
+        "csv": "out\\personal\\eval_noclose.csv"
+      }
+    },
+    {
+      "argv": [
+        "scan",
+        "data/02.jpg",
+        "--canny",
+        "50,150",
+        "--binarize",
+        "otsu",
+        "-o",
+        "out\\personal\\02_scan.jpg",
+        "--bw",
+        "out\\personal\\02_bw_otsu.png"
+      ],
+      "result": {
+        "command": "scan",
+        "found": true,
+        "corners": [
+          [
+            194.8,
+            219.8
+          ],
+          [
+            1304.2,
+            216.7
+          ],
+          [
+            1479.2,
+            1754.2
+          ],
+          [
+            29.2,
+            1772.9
+          ]
+        ],
+        "size_out": [
+          1450,
+          2051
+        ],
+        "ink_pct": 11.01,
+        "binarize": "otsu",
+        "out": "out\\personal\\02_scan.jpg",
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 201.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 3.57,
+        "path": "contour",
+        "ms": 14.4,
+        "bw": "out\\personal\\02_bw_otsu.png"
+      }
+    },
+    {
+      "argv": [
+        "scan",
+        "data/02.jpg",
+        "--canny",
+        "50,150",
+        "--binarize",
+        "adaptive",
+        "-o",
+        "out\\personal\\02_scan.jpg",
+        "--bw",
+        "out\\personal\\02_bw_adaptive.png"
+      ],
+      "result": {
+        "command": "scan",
+        "found": true,
+        "corners": [
+          [
+            194.8,
+            219.8
+          ],
+          [
+            1304.2,
+            216.7
+          ],
+          [
+            1479.2,
+            1754.2
+          ],
+          [
+            29.2,
+            1772.9
+          ]
+        ],
+        "size_out": [
+          1450,
+          2051
+        ],
+        "ink_pct": 10.01,
+        "binarize": "adaptive",
+        "out": "out\\personal\\02_scan.jpg",
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 201.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 3.57,
+        "path": "contour",
+        "ms": 12.1,
+        "bw": "out\\personal\\02_bw_adaptive.png"
+      }
+    },
+    {
+      "argv": [
+        "scan",
+        "data/02.jpg",
+        "--canny",
+        "50,150",
+        "--binarize",
+        "flat",
+        "-o",
+        "out\\personal\\02_scan.jpg",
+        "--bw",
+        "out\\personal\\02_bw_flat.png"
+      ],
+      "result": {
+        "command": "scan",
+        "found": true,
+        "corners": [
+          [
+            194.8,
+            219.8
+          ],
+          [
+            1304.2,
+            216.7
+          ],
+          [
+            1479.2,
+            1754.2
+          ],
+          [
+            29.2,
+            1772.9
+          ]
+        ],
+        "size_out": [
+          1450,
+          2051
+        ],
+        "ink_pct": 7.08,
+        "binarize": "flat",
+        "out": "out\\personal\\02_scan.jpg",
+        "noise_sigma": 1.24,
+        "filter_sigma": 1.0,
+        "median": 201.0,
+        "canny": [
+          50,
+          150
+        ],
+        "edge_pct": 3.57,
+        "path": "contour",
+        "ms": 14.0,
+        "bw": "out\\personal\\02_bw_flat.png"
+      }
+    }
+  ]
+}

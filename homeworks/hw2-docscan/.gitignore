@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+.coverage
+# Parent course ignores data and output, but the submission requires them.
+!data/
+!data/**
+!out/
+!out/**
