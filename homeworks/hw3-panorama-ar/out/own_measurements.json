@@ -1,0 +1,336 @@
+{
+  "parameters": {
+    "detector": "sift",
+    "ratio": 0.75,
+    "threshold": 3,
+    "iterations": 500,
+    "seed": 0,
+    "panorama_max_side": 1280,
+    "video_max_side": 640,
+    "opacity": 0.8
+  },
+  "inputs": {
+    "1.jpg": "ec1e42fe9c8573c71a127719b635ae395b2b4bba464f070797acb4c7879aaff7",
+    "1_1.jpg": "ea65d1947fb6abe12da026de8baea9321c970a316ebd0de619b97df4f0a9eadf",
+    "2.jpg": "e0a286a941e47530d35d78344134cbfc28b3c3f5df8fc23f796e41f53bf1c319",
+    "2_1.jpg": "9f74024338081d383718c73e6f1621a975ff371a2f3a65856d25938a650bf1b4",
+    "3.jpg": "97211e405545cd6b8f657e2524d812fd8030219ec9524bf4b187088cf3f91da2",
+    "3_1.jpg": "bd0bcee6e993650e7d7b162ea9268834905a4589aee452e5e27b6def94f51387",
+    "4.jpg": "3432a815d908ad01a0b200122bb1526ce90f065866d4c3fe6e6e5736613f2395",
+    "4_1.jpg": "e57c1ebf8cd35047ce145015a8690d19437a90f4df4208dac1aca3b550370f42",
+    "5.jpg": "d76c8e439aa00975d1a23d98d8d6de315a393f35d86a8551f9fe3f402f95133f",
+    "5_1.jpg": "2d9cc52eb49e2211f526326ec62638f2c7901d0cd121c6382182701b80b9d949",
+    "photo.jpg": "1ff2ce233b3457fb78196580f61a02bb900c44928b11a28c922fa443a5616ebc",
+    "video.MOV": "67b328a2e9240d94bffb96dd06bb78fbe919cf5795c5cc4f8e043a90741d2301",
+    "texture.png": "8aa97525a366480245b3cc00ee031e6f7c1846344955f4dc3c5744e92dfeaa18"
+  },
+  "rotation_all_five": {
+    "status": "failed",
+    "reason": "Слишком большой или пустой холст: проверьте H"
+  },
+  "rotation": {
+    "shape": [
+      3083,
+      4702,
+      3
+    ],
+    "pairs": [
+      {
+        "pair": [
+          1,
+          0
+        ],
+        "matches": 244,
+        "inliers": 105,
+        "inlier_ratio": 0.430327868852459,
+        "reprojection_px": 1.2816632249290807
+      },
+      {
+        "pair": [
+          2,
+          1
+        ],
+        "matches": 466,
+        "inliers": 261,
+        "inlier_ratio": 0.5600858369098712,
+        "reprojection_px": 0.9852493000971031
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "matches": 89,
+        "inliers": 44,
+        "inlier_ratio": 0.4943820224719101,
+        "reprojection_px": 1.1191389926232005
+      }
+    ],
+    "stitcher_status": 0,
+    "stitcher_shape": [
+      1157,
+      1810,
+      3
+    ],
+    "files": [
+      "data\\prepared\\rotation\\frame2.png",
+      "data\\prepared\\rotation\\frame3.png",
+      "data\\prepared\\rotation\\frame4.png",
+      "data\\prepared\\rotation\\frame5.png"
+    ]
+  },
+  "parallax": {
+    "shape": [
+      2668,
+      3243,
+      3
+    ],
+    "pairs": [
+      {
+        "pair": [
+          1,
+          0
+        ],
+        "matches": 67,
+        "inliers": 14,
+        "inlier_ratio": 0.208955223880597,
+        "reprojection_px": 0.954744183562955
+      },
+      {
+        "pair": [
+          2,
+          1
+        ],
+        "matches": 390,
+        "inliers": 141,
+        "inlier_ratio": 0.36153846153846153,
+        "reprojection_px": 0.8100762725799384
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "matches": 434,
+        "inliers": 170,
+        "inlier_ratio": 0.391705069124424,
+        "reprojection_px": 0.5912313481871811
+      },
+      {
+        "pair": [
+          4,
+          3
+        ],
+        "matches": 223,
+        "inliers": 100,
+        "inlier_ratio": 0.4484304932735426,
+        "reprojection_px": 0.4784783556293584
+      }
+    ],
+    "stitcher_status": 0,
+    "stitcher_shape": [
+      1053,
+      1068,
+      3
+    ],
+    "files": [
+      "data\\prepared\\parallax\\frame1.png",
+      "data\\prepared\\parallax\\frame2.png",
+      "data\\prepared\\parallax\\frame3.png",
+      "data\\prepared\\parallax\\frame4.png",
+      "data\\prepared\\parallax\\frame5.png"
+    ]
+  },
+  "reference_corners_original": [
+    [
+      233.33333333333334,
+      340.0
+    ],
+    [
+      1633.3333333333335,
+      346.6666666666667
+    ],
+    [
+      1646.6666666666667,
+      2336.666666666667
+    ],
+    [
+      236.66666666666669,
+      2336.666666666667
+    ]
+  ],
+  "video": {
+    "original_size": [
+      720,
+      1280
+    ],
+    "fps": 30.0,
+    "prepared_size": [
+      360,
+      640
+    ],
+    "frames": 503
+  },
+  "ar": [
+    {
+      "frames": 503,
+      "tracked": 450,
+      "tracking_ratio": 0.8946322067594433,
+      "fps": 3.5284456324697167,
+      "elapsed_seconds": 142.55568950000452,
+      "alpha": 1.0,
+      "stationary_frames": [
+        117,
+        126
+      ],
+      "jitter_raw_px": 0.303663837880281,
+      "jitter_smooth_px": 0.3036638378802778,
+      "stationary_tracked": 10,
+      "lost_frames": [
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502
+      ],
+      "initial_frames": [
+        0,
+        39
+      ],
+      "initial_rms_raw_px": 0.5651659253891567,
+      "initial_rms_smooth_px": 0.5651659253891559
+    },
+    {
+      "frames": 503,
+      "tracked": 450,
+      "tracking_ratio": 0.8946322067594433,
+      "fps": 3.531037974726805,
+      "elapsed_seconds": 142.45103100000415,
+      "alpha": 0.4,
+      "stationary_frames": [
+        117,
+        126
+      ],
+      "jitter_raw_px": 0.303663837880281,
+      "jitter_smooth_px": 0.17991961028288236,
+      "stationary_tracked": 10,
+      "lost_frames": [
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502
+      ],
+      "initial_frames": [
+        0,
+        39
+      ],
+      "initial_rms_raw_px": 0.5651659253891567,
+      "initial_rms_smooth_px": 0.49825590812694753
+    }
+  ],
+  "stable_selection": {
+    "frames": [
+      117,
+      126
+    ],
+    "centroid_span_px": 0.7185697990034466,
+    "criterion": "minimum centroid bounding-box diagonal over 10 tracked frames"
+  }
+}

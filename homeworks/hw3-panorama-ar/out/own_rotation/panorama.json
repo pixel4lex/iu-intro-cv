@@ -1,0 +1,45 @@
+{
+  "shape": [
+    3083,
+    4702,
+    3
+  ],
+  "pairs": [
+    {
+      "pair": [
+        1,
+        0
+      ],
+      "matches": 244,
+      "inliers": 105,
+      "inlier_ratio": 0.430327868852459,
+      "reprojection_px": 1.2816632249290807
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "matches": 466,
+      "inliers": 261,
+      "inlier_ratio": 0.5600858369098712,
+      "reprojection_px": 0.9852493000971031
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "matches": 89,
+      "inliers": 44,
+      "inlier_ratio": 0.4943820224719101,
+      "reprojection_px": 1.1191389926232005
+    }
+  ],
+  "stitcher_status": 0,
+  "stitcher_shape": [
+    1157,
+    1810,
+    3
+  ]
+}
